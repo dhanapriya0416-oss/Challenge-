@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industrial Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Industrial Dashboard</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="integration.html">Integration</a></li>
+            <li><a href="#">Reports</a></li>
+            <li><a href="#">Analytics</a></li>
+            <li><a href="#">Settings</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>Dashboard Overview</h1>
+        </header>
+
+        <section class="statistics">
+            <div class="card">
+                <h3>Machine Status</h3>
+                <p id="machine-status">Loading...</p>
+            </div>
+            <div class="card">
+                <h3>Production Rate</h3>
+                <p id="production-rate">Loading...</p>
+            </div>
+            <div class="card">
+                <h3>Energy Consumption</h3>
+                <p id="energy-consumption">Loading...</p>
+            </div>
+        </section>
+
+        <section class="charts">
+            <h3>Machine Performance</h3>
+            <canvas id="machineChart"></canvas>
+        </section>
+
+        <section class="charts">
+            <h3>Energy Efficiency</h3>
+            <canvas id="energyChart"></canvas>
+        </section>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
